@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbershop | Premium Barbershop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="crown-icon">&#10022;</div>
+            <p>Barbershop</p>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">Welcome</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#barbers">Barbers</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#book">Book Now</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="subtitle">location</p>
+            <h1>Where Craft<br>Meets Character</h1>
+            <p class="description">Precision cuts, sculpted beards, and a luxury experience that redefines your look.</p>
+            <div class="hero-buttons">
+                <a href="#book" class="btn-primary">Book Appointment</a>
+                <a href="#services" class="btn-secondary">Our Services</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="stat-item">
+            <h3>5,000+</h3>
+            <p>Cuts Delivered</p>
+        </div>
+        <div class="stat-item">
+            <h3>12</h3>
+            <p>Years of Mastery</p>
+        </div>
+        <div class="stat-item">
+            <h3>4.9</h3>
+            <p>Average Rating</p>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="servicios" id="services">
+        <div class="section-header">
+            <p class="section-tag">Our Services</p>
+            <h2>The Luxury Experience</h2>
+        </div>
+        <div class="servicios-grid">
+            <div class="servicio-card">
+                <div class="servicio-img">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=400&fit=crop" alt="Combo" alt="Premium Cut">
+                </div>
+                <div class="servicio-info">
+                    <h3>The Royal Cut</h3>
+                    <p>Precision fade, scissor or clipper cut with straight-razor finish and scalp treatment.</p>
+                    <div class="servicio-footer">
+                        <span class="precio">$65 USD</span>
+                        <span class="tiempo"><i class="far fa-clock"></i> 45 min</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="servicio-card">
+                <div class="servicio-img">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=400&fit=crop" alt="Combo">
+                </div>
+                <div class="servicio-info">
+                    <h3>Beard Sculpting</h3>
+                    <p>Design, straight-razor line-up, hot towel treatment, and essential oil conditioning.</p>
+                    <div class="servicio-footer">
+                        <span class="precio">$45 USD</span>
+                        <span class="tiempo"><i class="far fa-clock"></i> 30 min</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="servicio-card">
+                <div class="servicio-img">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=400&fit=crop" alt="Combo">
+                </div>
+                <div class="servicio-info">
+                    <h3>The Full Crown</h3>
+                    <p>Cut + beard + facial treatment + complimentary drink. The complete experience.</p>
+                    <div class="servicio-footer">
+                        <span class="precio">$110 USD</span>
+                        <span class="tiempo"><i class="far fa-clock"></i> 75 min</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="servicio-card">
+                <div class="servicio-img">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=400&fit=crop" alt="Combo">
+                </div>
+                <div class="servicio-info">
+                    <h3>Executive Facial</h3>
+                    <p>Deep cleansing, exfoliation, and mask treatment tailored for men.</p>
+                    <div class="servicio-footer">
+                        <span class="precio">$75 USD</span>
+                        <span class="tiempo"><i class="far fa-clock"></i> 40 min</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Barbers -->
+    <section class="barberos" id="barbers">
+        <div class="section-header light">
+            <p class="section-tag">The Team</p>
+            <h2>Masters of the Blade</h2>
+        </div>
+        <div class="barberos-grid">
+            <div class="barbero-card">
+                <div class="barbero-img">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=400&fit=crop" alt="Combo">
+                </div>
+                <div class="barbero-info">
+                    <h3>Marcus Steele</h3>
+                    <p class="especialidad">Fade Specialist</p>
+                    <p class="bio">15 years in the game. His fades are considered the sharpest in Manhattan.</p>
+                    <div class="barbero-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="barbero-card">
+                <div class="barbero-img">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=400&fit=crop" alt="Combo">
+                </div>
+                <div class="barbero-info">
+                    <h3>Name</h3>
+                    <p class="especialidad">Beard & Scissor</p>
+                    <p class="bio">Beard architect. Every design is a custom piece of art.</p>
+                    <div class="barbero-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="barbero-card">
+                <div class="barbero-img">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=400&fit=crop" alt="Combo">
+                </div>
+                <div class="barbero-info">
+                    <h3>name</h3>
+                    <p class="especialidad">Classic Styles</p>
+                    <p class="bio">Specialist in classic and vintage cuts. Pompadours, slickbacks, and sideparts.</p>
+                    <div class="barbero-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="barbero-card">
+                <div class="barbero-img">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=400&fit=crop" alt="Combo">
+                </div>
+                <div class="barbero-info">
+                    <h3>Name</h3>
+                    <p class="especialidad">Color & Design</p>
+                    <p class="bio">Expert in men's color, razor designs, and urban trends.</p>
+                    <div class="barbero-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="galeria" id="gallery">
+        <div class="section-header">
+            <p class="section-tag">Portfolio</p>
+            <h2>Recent Work</h2>
+        </div>
+        <div class="galeria-grid">
+            <div class="galeria-item tall">
+                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=400&fit=crop" alt="Combo">
+                <div class="galeria-overlay">
+                    <i class="fas fa-cut"></i>
+                </div>
+            </div>
+            <div class="galeria-item">
+                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=400&fit=crop" alt="Combo">
+                <div class="galeria-overlay">
+                    <i class="fas fa-cut"></i>
+                </div>
+            </div>
+            <div class="galeria-item">
+                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=400&fit=crop" alt="Combo">
+                <div class="galeria-overlay">
+                    <i class="fas fa-cut"></i>
+                </div>
+            </div>
+            <div class="galeria-item wide">
+                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=400&fit=crop" alt="Combo">
+                <div class="galeria-overlay">
+                    <i class="fas fa-cut"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bookings -->
+    <section class="reservas" id="book">
+        <div class="reservas-container">
+            <div class="reservas-info">
+                <p class="section-tag">Reservations</p>
+                <h2>Book Your Seat</h2>
+                <p class="reservas-desc">Choose your service, preferred barber, and time. We'll send confirmation via text.</p>
+
+                <div class="info-contacto">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>·······</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon - Sat: 10:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone / Text</h4>
+                            <p>+1.....</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="reservas-form" id="reservaForm">
+                <div class="form-group">
+                    <label for="nombre">Full Name</label>
+                    <input type="text" id="nombre" required placeholder="Your name">
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Phone Number</label>
+                    <input type="tel" id="telefono" required placeholder="(212)....">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="servicio">Service</label>
+                        <select id="servicio" required>
+                            <option value="">Select...</option>
+                            <option value="corte">The Royal Cut — $65</option>
+                            <option value="barba">Beard Sculpting — $45</option>
+                            <option value="combo">The Full Crown — $110</option>
+                            <option value="facial">Executive Facial — $75</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="barbero">Barber</label>
+                        <select id="barbero" required>
+                            <option value="">Select...</option>
+                            <option value="name">name</option>
+                            <option value="name">name</option>
+                            <option value="name">name</option>
+                            <option value="name">name</option>
+                            <option value="name">name</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fecha">Date</label>
+                        <input type="date" id="fecha" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="hora">Time</label>
+                        <select id="hora" required>
+                            <option value="">Select...</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="12:00">12:00 PM</option>
+                            <option value="13:00">1:00 PM</option>
+                            <option value="14:00">2:00 PM</option>
+                            <option value="15:00">3:00 PM</option>
+                            <option value="16:00">4:00 PM</option>
+                            <option value="17:00">5:00 PM</option>
+                            <option value="18:00">6:00 PM</option>
+                            <option value="19:00">7:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="notas">Additional Notes</label>
+                    <textarea id="notas" rows="3" placeholder="Anything we should know?"></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <span>Confirm Booking</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- My Bookings -->
+    <section class="mis-reservas" id="misReservas" style="display: none;">
+        <div class="section-header">
+            <p class="section-tag">Dashboard</p>
+            <h2>Your Appointments</h2>
+        </div>
+        <div class="reservas-list" id="reservasList"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Blade & Crown</h3>
+                <p>A premium barbershop dedicated to the art of men's grooming. Every cut is an experience.</p>
+                <div class="footer-social">
+                    <a href="https://wa.me/" target="_blank" class="social-btn whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://instagram.com/" target="_blank" class="social-btn instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-btn facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#barbers">Barbers</a></li>
+                    <li><a href="#book">Book Now</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-horario">
+                <h4>Hours</h4>
+                <ul>
+                    <li><span>Mon - Fri</span> <span>10:00 AM - 8:00 PM</span></li>
+                    <li><span>Saturday</span> <span>10:00 AM - 6:00 PM</span></li>
+                    <li><span>Sunday</span> <span>Closed</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; Blade & Crown. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <div class="modal-icon">&#10003;</div>
+            <h3>Booking Confirmed!</h3>
+            <p id="modalText">Your appointment has been successfully scheduled.</p>
+            <button class="btn-close" onclick="cerrarModal()">Got it</button>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
